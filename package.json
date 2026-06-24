@@ -1,0 +1,10 @@
+{
+    "name": "rabies-cube",
+    "type": "module",
+    "scripts": {
+        "test":   "node --test assets/js/storage.test.js",
+        "scss":   "npx sass assets/css/style.scss assets/css/style.min.css --style=compressed --no-source-map",
+        "serve":  "npx serve . -p 8060",
+        "deploy": "npx wrangler pages deploy . --project-name=rabies-cube --branch=main"
+    }
+}
